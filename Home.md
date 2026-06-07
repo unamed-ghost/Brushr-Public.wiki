@@ -13,8 +13,5 @@ Currently in version 1.0 for iOS 26 or later.
 * Known Issues / Roadmap
 
 ## Latest news
-Hier ein Vorschlag:
-
-**Latest News**
 **Brushr 1.0 soon available!**
 We're in the final stages of development and Brushr will be available on the App Store soon. Stay tuned!
