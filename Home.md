@@ -1,4 +1,4 @@
-Welcome to the Brushr-Public wiki!
+Welcome to the Brushr wiki!
 
 Brushr helps you turn oral care into a habit. Motivating features support you in building a reliable routine.
 
