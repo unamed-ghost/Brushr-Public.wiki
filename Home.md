@@ -2,7 +2,7 @@ Welcome to the Brushr wiki!
 
 Brushr helps you turn oral care into a habit. Motivating features support you in building a reliable routine.
 
-Currently in version 1.0 for iOS 26 or later.
+Soon available in version 1.0 for iOS 26 or later.
 
 ## Impression
 <img width="301" height="620" src="https://github.com/user-attachments/assets/3f1cb639-ff7a-4e9c-85f7-77a16f20b7ef" />
