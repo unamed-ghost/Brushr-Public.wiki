@@ -1,12 +1,18 @@
+## 1.1 (coming soon, work in progress)
+Planed features
+* Enhancement (Code): Version and build number
+* Enhancement (UI): Settings
+* New feature: Reminders
+
 ## 1.0 / Build 11
 First Release, 14.06.2026
-* Code cleaned up
-* Better performance
+* Enhancement (Code): Cleaned up
+* Enhancement: Better performance
 
 ## 0.5 RC 2 / Build 9
 Second Release Candidate, 07.06.2026
-* Fixed issue with counting brushing streaks
-* Fixed translation issue
+* Fix: Counting brushing streaks
+* Fix: Translation
 
 ## 0.5 RC 1 / Build 8
 First Release Candidate, 04.06.2026
