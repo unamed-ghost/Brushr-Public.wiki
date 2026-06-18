@@ -1,5 +1,5 @@
 ## 1.1 (coming soon, work in progress)
-Planed features
+Not yet released, release planned for 28.06.2026
 * Enhancement (Code): Version and build number
 * Enhancement (UI): Settings
 * New feature: Reminders
