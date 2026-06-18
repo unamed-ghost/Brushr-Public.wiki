@@ -1,3 +1,8 @@
+## 1.0 / Build 11
+First Release, 14.06.2026
+* Code cleaned up
+* Better performance
+
 ## 0.5 RC 2 / Build 9
 Second Release Candidate, 07.06.2026
 * Fixed issue with counting brushing streaks
