@@ -1,8 +1,14 @@
-## 1.1 (coming soon, work in progress)
-Not yet released, release planned for 28.06.2026
-* Enhancement (Code): Version and build number
-* Enhancement (UI): Settings
+## 1.2
+Work in progress, planned for 02.07.2026
+* New feature: More statistics
+* Country availability: Full European Union, Switzerland, parts of Middle East and Asia
+* Preparation for further features step 2: Major UI change
+
+## 1.1 / Build 12
+**Current public release**, 26.06.2026
 * New feature: Reminders
+* Improved performance
+* Preparation for further features step 1: Minor UI changes, functions prepared in source code
 
 ## 1.0 / Build 11
 First Release, 14.06.2026
