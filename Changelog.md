@@ -7,7 +7,7 @@ Work in progress, planned for 02.07.2026
 ## 1.1 / Build 12
 **Current public release**, 26.06.2026
 * New feature: Reminders
-* Improved performance
+* Enhancement: Better performance on older devices
 * Preparation for further features step 1: Minor UI changes, functions prepared in source code
 
 ## 1.0 / Build 11
