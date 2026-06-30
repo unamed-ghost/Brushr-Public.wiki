@@ -5,5 +5,5 @@ Brushr helps you turn oral care into a habit. Motivating features support you in
 Available for iOS 26 or later.
 
 ## Latest news
-**Brushr 1.0 is available!**
-Now on Apple App Store
+**Brushr 1.1 is available!**
+In this version, you can now be reminded to brush your teeth exactly the way you want. We've also made a lot of preparations behind the scenes to enable upcoming features, and revamped the user interface to make it even more intuitive to use.
