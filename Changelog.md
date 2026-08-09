@@ -3,13 +3,13 @@
 * New feature: Sync your brushing sessions with Apple Health
 
 ## 1.2
-**Current public release**, 01.07.2026
+**Enhancement, current public release**, 01.07.2026
 * New feature: More statistics
 * Country availability: Full European Union, Switzerland, parts of Middle East and Asia
 * Preparation for further features step 2: Major UI change
 
 ## 1.1 / Build 12
-**Current public release**, 26.06.2026
+**Added reminders**, 26.06.2026
 * New feature: Reminders
 * Enhancement: Better performance on older devices
 * Preparation for further features step 1: Minor UI changes, functions prepared in source code
