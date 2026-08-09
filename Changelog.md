@@ -1,5 +1,9 @@
+## 1.3
+**Internal tests**, release 17.08.2026
+* New feature: Sync your brushing sessions with Apple Health
+
 ## 1.2
-Work in progress, planned for 02.07.2026
+**Current public release**, 01.07.2026
 * New feature: More statistics
 * Country availability: Full European Union, Switzerland, parts of Middle East and Asia
 * Preparation for further features step 2: Major UI change
