@@ -1,6 +1,11 @@
 ## 1.3
 **Currently in internal testing**, available to public 17.08.2026
 * New feature: Sync your brushing sessions with Apple Health
+* New feature: Share selected statistics
+* Enhancement: Brushing streak indicator showing whether you brushed today
+* Enhancement: Manual entries with quick selection of the current time
+* Enhancement: Clearer reminder notifications
+* Fix: Manual entries can no longer be created for future dates
 
 ## 1.2 / Build 14
 **Current public release**, 01.07.2026
