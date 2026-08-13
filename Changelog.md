@@ -1,4 +1,4 @@
-## 1.3
+## 1.3 / Build 18
 **Currently in internal testing**, available to public 17.08.2026
 * New feature: Sync your brushing sessions with Apple Health
 * New feature: Share selected statistics
