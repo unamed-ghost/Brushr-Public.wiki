@@ -1,5 +1,9 @@
-## 1.3 / Build 18
-**Currently in internal testing**, available to public 17.08.2026
+## 1.4 / Build 21
+**Currently in development**, available to public 17.08.2026
+* New feature: AI-powered tips and summaries of your results
+
+## 1.3 / Build 20
+**Currently in Apple App Store Review**, available to public 17.08.2026
 * New feature: Sync your brushing sessions with Apple Health
 * New feature: Share selected statistics
 * Enhancement: Brushing streak indicator showing whether you brushed today
