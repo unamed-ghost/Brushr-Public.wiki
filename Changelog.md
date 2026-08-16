@@ -1,5 +1,5 @@
 ## 1.4 / Build 21
-**Currently in development**, available to public 17.08.2026
+**Currently in development**, available to public soon
 * New feature: AI-powered tips and summaries of your results
 
 ## 1.3 / Build 20
