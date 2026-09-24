@@ -1,5 +1,5 @@
 ## 1.4
-**Not yet in development**,
+**Not yet in development**
 * New feature: AI-powered tips and summaries of your results
 
 ## 1.3.1
