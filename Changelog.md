@@ -1,9 +1,16 @@
-## 1.4 / Build 21
-**Currently in development**, available to public soon
+## 1.4
+**Not yet in development**,
 * New feature: AI-powered tips and summaries of your results
 
+## 1.3.1
+**Currently in development**, no release date is available yet
+* Enhancement: Order of brushing steps changed
+* Enhancement: Separate screen when using dental floss
+* Fix: When entries are deleted in Brushr, they are also deleted in Apple Health
+* Preparation: AI features
+
 ## 1.3 / Build 20
-**Currently in Apple App Store Review**, available to public 17.08.2026
+**Current public release**,  17.08.2026
 * New feature: Sync your brushing sessions with Apple Health
 * New feature: Share selected statistics
 * Enhancement: Brushing streak indicator showing whether you brushed today
@@ -12,7 +19,7 @@
 * Fix: Manual entries can no longer be created for future dates
 
 ## 1.2 / Build 14
-**Current public release**, 01.07.2026
+Released 01.07.2026
 * New feature: More statistics
 * Country availability: Full European Union, Switzerland, parts of Middle East and Asia
 * Preparation for further features step 2: Major UI change
